@@ -2,11 +2,29 @@
   "version": 3,
   "rules": [
     {
+      "domain": [
+        "openai-api.arkoselabs.com",
+        "client-api.arkoselabs.com",
+        "rum.browser-intake-datadoghq.com",
+        "browser-intake-us5-datadoghq.com",
+        "static.cloudflareinsights.com",
+        "anthropic.auth0.com",
+        "anthropic.imgix.net",
+        "anthropic.com.cdn.cloudflare.net",
+        "aiplatform.googleapis.com",
+        "antigravity.google.com"
+      ],
       "domain_suffix": [
         "platform.openai.com",
+        "windsurf.com",
         "chat.sqlboy.me",
-        "chatgpt.sqlboy.me",
-        "windsurf.com"
+        "chatgpt.sqlboy.me"
+      ],
+      "ip_cidr": [
+        "160.79.104.0/21",
+        "153.61.208.0/20",
+        "153.61.224.0/22",
+        "2607:6bc0::/48"
       ]
     }
   ]

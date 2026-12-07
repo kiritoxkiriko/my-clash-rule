@@ -121,6 +121,14 @@ sing-box 使用两级生成结果：
 
 `GEOSITE` / `GEOIP` 不能直接写进 sing-box source rule-set，所以模板通过 MetaCubeX 的远程 `.srs` 引用。
 
+### 规则来源
+
+* `GEOSITE` 引用 MetaCubeX 的 geosite 数据库，上游数据为 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)。
+* `rules/*.list` 为手工维护，其中 `ai.list` 的补充域名取自 [zfdang/clash-ruleset-ai-providers](https://github.com/zfdang/clash-ruleset-ai-providers/blob/main/rules/ai-providers.yaml)。
+* `ai.list` 的 IP 网段取自 Anthropic 官方公布的 [IP 地址文档](https://platform.claude.com/docs/en/api/ip-addresses)。
+
+每条规则的来源在各 `.list` 文件的注释里另有标注。
+
 ---
 
 ## 生成命令
