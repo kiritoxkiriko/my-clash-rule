@@ -549,7 +549,6 @@ proxy-groups:
       - Proxy
       - Manual
       - Manual2
-      - Manual2
       - DIRECT
 
   - name: Direct

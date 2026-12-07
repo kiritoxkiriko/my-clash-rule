@@ -144,7 +144,7 @@ proxy-groups:
       - US
       - KR
       - Manual
-      - Manul2
+      - Manual2
       - DIRECT
 
   - name: Games-Direct
@@ -158,7 +158,7 @@ proxy-groups:
     proxies:
       - Proxy
       - Manual
-      - Manul2
+      - Manual2
       - DIRECT
 
   - name: Dev-CN
@@ -170,8 +170,9 @@ proxy-groups:
   - name: Dev
     type: select
     proxies:
+      - Proxy
       - Manual
-      - Manul2
+      - Manual2
       - SG
       - HK-Advance
       - HK
@@ -181,7 +182,6 @@ proxy-groups:
       - US-Advance
       - US
       - KR
-      - Proxy
       - DIRECT
 
   - name: Netflix
@@ -198,7 +198,7 @@ proxy-groups:
       - US
       - KR
       - Manual
-      - Manul2
+      - Manual2
       - DIRECT
 
   - name: Disney
@@ -215,7 +215,7 @@ proxy-groups:
       - US
       - KR
       - Manual
-      - Manul2
+      - Manual2
       - DIRECT
 
   - name: Video-TW
@@ -224,7 +224,7 @@ proxy-groups:
       - TW
       - Proxy
       - Manual
-      - Manul2
+      - Manual2
       - DIRECT
 
   - name: Video-US
@@ -234,7 +234,7 @@ proxy-groups:
       - US
       - Proxy
       - Manual
-      - Manul2
+      - Manual2
       - DIRECT
 
   - name: Video-JP
@@ -244,7 +244,7 @@ proxy-groups:
       - JP
       - Proxy
       - Manual
-      - Manul2
+      - Manual2
       - DIRECT
 
   - name: Video-Common
@@ -261,7 +261,7 @@ proxy-groups:
       - US
       - KR
       - Manual
-      - Manul2
+      - Manual2
       - DIRECT
 
   - name: VRChat
@@ -269,7 +269,7 @@ proxy-groups:
     proxies:
       - Proxy
       - Manual
-      - Manul2
+      - Manual2
       - DIRECT
 
   - name: Direct
@@ -303,7 +303,7 @@ proxy-groups:
       - US
       - KR
       - Manual
-      - Manul2
+      - Manual2
       - DIRECT
 
   - name: Final
@@ -312,7 +312,7 @@ proxy-groups:
       - DIRECT
       - Proxy
       - Manual
-      - Manul2
+      - Manual2
 
   - name: DNS
     type: select
@@ -324,7 +324,7 @@ proxy-groups:
     type: select
     include-all: true
 
-  - name: Manul2
+  - name: Manual2
     type: select
     include-all: true
 

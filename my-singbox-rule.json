@@ -75,8 +75,8 @@
     {
       "type": "selector",
       "tag": "Dev",
-      "outbounds": ["Manual", "Manual2", "SG", "HK-Advance", "HK", "TW", "JP-Advance", "JP", "US-Advance", "US", "KR", "Proxy", "direct"],
-      "default": "Manual"
+      "outbounds": ["Proxy", "Manual", "Manual2", "SG", "HK-Advance", "HK", "TW", "JP-Advance", "JP", "US-Advance", "US", "KR", "direct"],
+      "default": "Proxy"
     },
     {
       "type": "selector",
@@ -131,6 +131,12 @@
       "tag": "China",
       "outbounds": ["direct", "Proxy"],
       "default": "direct"
+    },
+    {
+      "type": "selector",
+      "tag": "Ads",
+      "outbounds": ["block", "direct"],
+      "default": "block"
     },
     {
       "type": "selector",
@@ -262,7 +268,7 @@
       },
       {
         "rule_set": ["custom-ads", "geosite-category-ads-all"],
-        "outbound": "block"
+        "outbound": "Ads"
       },
       {
         "rule_set": ["custom-ai", "geosite-category-ai-!cn", "geosite-anthropic", "geosite-openai"],
